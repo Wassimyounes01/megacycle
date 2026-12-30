@@ -6,10 +6,29 @@
 
 <h1 align="center">🔁 Megacycle</h1>
 
+Turn a quick inspection of a code project into a ranked maintenance list. Each suggestion includes a reason, so a team can decide which checks or missing files deserve attention first.
+
+## Which part of the project needs maintenance first?
+
+Imagine three JavaScript files and only one matching test file. The sample check flags the other two and proposes adding tests. On later passes, the backlog shows how often that same suggestion has appeared.
+
+- **Plan a maintenance session** — Review the counts of unfinished notes and missing tests. Turn the most relevant findings into specific issues for the next sprint.
+- **Prepare a new project** — Check whether the project has instructions and an automated test workflow. Catch gaps before inviting another contributor.
+
+> [!TIP]
+> Run `node examples/demo.cjs` in a fresh copy. Compare `top backlog` across the three rounds and watch the `seen` count.
+
+The test check matches filenames. It can miss tests with unusual names and cannot measure how much code those tests actually exercise.
+
+<details>
+<summary><strong>Technical overview</strong></summary>
+
 <p align="center">
   <b>Point it at your project and it runs a fleet of cheap health scanners in parallel, predicts what to build next, and grows its own checklist over time.</b><br>
   <sub>Megacycle is a continuous self-improvement engine for a codebase. Each round it runs a fleet of tiny, $0, local scanners in parallel — test coverage, doc freshness, dependency drift, TODO/FIXME debt, untested files — each of which reads real on-disk state and PREDICTS the highest-leverage builds to do next. Predictions merge into a ranked, deduplicated backlog; anything that keeps recurring is PROMOTED into a new standing scanner, so the checklist grows itself. Scanners are just objects with scan() and predict(); bring your own, and plug in any LLM to enrich predictions. Runs once, N rounds, or forever.</sub>
 </p>
+
+</details>
 
 <p align="center">
 <img src="https://img.shields.io/badge/license-MIT-5EC8B8" alt="MIT">
