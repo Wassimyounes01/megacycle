@@ -20,6 +20,18 @@ Imagine three JavaScript files and only one matching test file. The sample check
 
 The test check matches filenames. It can miss tests with unusual names and cannot measure how much code those tests actually exercise.
 
+## Spot a setup guide that never explains how to start
+
+An assistant asked about a release checklist may see that a README exists and move on. New contributors can still get stuck if the file contains only a title and installation command.
+
+**Worked example** — Point the documentation check at a practice project with a recent eight-line README. Inspect the `doc-freshness` suggestion for a quick start, examples and project layout. Add a worked example and troubleshooting notes so the guide has at least 20 lines. Rerun the scan and check that the new results no longer flag it for length.
+
+**What you gain** — A maintainer gets a specific reason to inspect the guide. Ask a newcomer to follow the instructions to judge whether the change helped.
+
+**When to keep it simple** — For one document, read it directly. The line count is a rough signal and cannot assess clarity.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 <details>
 <summary><strong>Technical overview</strong></summary>
 
